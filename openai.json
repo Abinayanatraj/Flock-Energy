@@ -1,0 +1,2 @@
+uvicorn app.main:app --port 8000 &
+curl http://localhost:8000/openapi.json > openapi.json
